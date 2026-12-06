@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Weriva Studio – independent mobile apps and games.">
+<title>Weriva Studio</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #faf8ff;
+    color: #29243b;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 22px 7%;
+    background: white;
+    border-bottom: 1px solid #eee8f8;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #7954c5;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #625974;
+    text-decoration: none;
+    margin-right: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #7954c5;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: linear-gradient(
+        135deg, #eee5ff, #fff0f6, #e6f4ff
+    );
+    animation: appear 1s ease;
+}
+
+.tag {
+    display: inline-block;
+    background: #ffffffb0;
+    color: #7954c5;
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: clamp(42px, 8vw, 76px);
+    line-height: 1.2;
+    margin: 25px 0 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 35px;
+    font-size: 19px;
+    color: #6b617c;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 30px;
+    border-radius: 30px;
+    background: #7954c5;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #6240ab;
+    transform: translateY(-3px);
+}
+
+section {
+    max-width: 1050px;
+    margin: auto;
+    padding: 65px 24px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #756d83;
+    margin-bottom: 35px;
+}
+
+.apps {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(240px, 1fr)
+    );
+    gap: 24px;
+}
+
+.card {
+    background: white;
+    border-radius: 24px;
+    padding: 30px;
+    border: 1px solid #eee8f8;
+    box-shadow: 0 8px 30px #7954c50c;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px #7954c520;
+}
+
+.app-icon {
+    width: 85px;
+    height: 85px;
+    display: grid;
+    place-items: center;
+    border-radius: 22px;
+    font-size: 40px;
+    background: linear-gradient(
+        135deg, #ffd6e8, #e0ccff
+    );
+}
+
+.status {
+    display: inline-block;
+    background: #eee5ff;
+    color: #7049b5;
+    border-radius: 20px;
+    padding: 5px 13px;
+    font-size: 12px;
+}
+
+.card p {
+    color: #756d83;
+}
+
+.about {
+    text-align: center;
+    max-width: 720px;
+}
+
+.contact {
+    text-align: center;
+    background: #f0eafa;
+    border-radius: 25px;
+    margin: 20px auto 60px;
+    padding: 45px 24px;
+    width: 90%;
+}
+
+footer {
+    background: white;
+    border-top: 1px solid #eee8f8;
+    text-align: center;
+    padding: 30px 20px;
+    color: #756d83;
+    font-size: 13px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">WERIVA STUDIO</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#apps">Apps & Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+    <span class="tag">INDEPENDENT MOBILE DEVELOPMENT</span>
+    <h1>Weriva Studio</h1>
+    <p>
+        Creating beautiful, enjoyable and thoughtful
+        digital experiences for everyday life.
+    </p>
+    <a class="button" href="#apps">
+        Explore our apps
+    </a>
+</header>
+
+<section id="apps">
+    <h2>Apps & Games</h2>
+    <p class="subtitle">
+        Discover our growing collection of digital experiences.
+    </p>
+
+    <div class="apps">
+
+        <article class="card">
+            <div class="app-icon">🍬</div>
+            <h3>Sugar Gems</h3>
+            <span class="status">Coming soon</span>
+            <p>
+                A colorful and relaxing puzzle game
+                filled with sweet challenges,
+                beautiful themes and fun moments.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="app-icon">✦</div>
+            <h3>Future Projects</h3>
+            <span class="status">Stay tuned</span>
+            <p>
+                More creative games and useful
+                mobile applications in the future.
+            </p>
+        </article>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Weriva Studio</h2>
+    <p>
+        Weriva Studio is an independent mobile
+        development studio focused on creating
+        enjoyable games and useful applications.
+        Our goal is to combine simplicity,
+        creativity and beautiful design.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact & Privacy</h2>
+    <p>
+        Support and privacy information will be
+        available before our first app launches.
+    </p>
+</section>
+
+<footer>
+    &copy; 2026 Weriva Studio. All rights reserved.
+</footer>
+
+</body>
+</html>
