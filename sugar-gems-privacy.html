@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -27,6 +26,7 @@
         }
         a {
             color: #7952b3;
+            overflow-wrap: anywhere;
         }
         .app-icon {
             width: 90px;
@@ -40,6 +40,14 @@
             color: #777;
             font-size: 14px;
         }
+        @media (max-width: 480px) {
+            body {
+                padding: 15px 10px;
+            }
+            main {
+                padding: 20px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -48,43 +56,88 @@
         <img src="sugar-gems.png" class="app-icon" alt="Sugar Gems">
         <h1>Privacy Policy</h1>
         <p>Sugar Gems | Weriva Studio</p>
-        <p>Draft - December 6, 2026</p>
+        <p>Draft - December 10, 2026</p>
     </header>
 
     <h2>1. Introduction</h2>
     <p>
-        This Privacy Policy describes how information is handled
-        when you use Sugar Gems, a mobile puzzle game developed
-        under the name Weriva Studio.
+        This Privacy Policy explains how personal information is
+        handled when you use Sugar Gems, a mobile puzzle game
+        developed and published under the name Weriva Studio.
     </p>
     <p>
-        Data controller: [To be completed before release].
+        We aim to protect the privacy of all users,
+        including children.
+    </p>
+    <p>
+        Data controller: [Full legal name and contact address
+        to be completed before release].
+    </p>
+    <p>
+        Contact email:
+        <a href="mailto:werivastudio@gmail.com">
+            werivastudio@gmail.com
+        </a>
     </p>
 
     <h2>2. Local Game Data</h2>
     <p>
-        Sugar Gems stores game progress, scores, unlocked themes,
-        language preferences, sound settings, gameplay state
-        and age category locally on your device.
+        Sugar Gems does not require users to create an account
+        or provide their name or email address to play.
     </p>
     <p>
-        The game does not require users to create an account.
-        The selected year of birth is used to determine an age
-        category. The game stores the resulting category rather
-        than the selected year.
+        The game stores certain information locally on your
+        device, including:
+    </p>
+    <ul>
+        <li>Game progress and scores.</li>
+        <li>Unlocked themes.</li>
+        <li>Language and sound preferences.</li>
+        <li>Saved gameplay state.</li>
+        <li>Available in-game rewards and power-ups.</li>
+        <li>Age category.</li>
+    </ul>
+    <p>
+        The selected year of birth is used locally to determine
+        the appropriate age category. The game stores the
+        resulting age category rather than the selected year.
+    </p>
+    <p>
+        The game does not intentionally transmit the selected
+        year of birth to advertising providers.
     </p>
 
     <h2>3. Advertising</h2>
     <p>
-        Sugar Gems uses Google AdMob to display banner advertisements
-        and optional rewarded advertisements.
+        Sugar Gems uses Google AdMob to display banner
+        advertisements and optional rewarded video advertisements.
     </p>
     <p>
-        Google may process information such as IP addresses,
-        device information, advertising interactions, diagnostic
-        information and identifiers available to its services,
-        depending on device settings, age category and applicable
-        privacy choices.
+        Depending on the user's age category, device settings,
+        location and privacy choices, Google Mobile Ads SDK
+        may collect and process information such as:
+    </p>
+    <ul>
+        <li>
+            IP addresses and approximate location inferred
+            from IP addresses.
+        </li>
+        <li>Device information and applicable identifiers.</li>
+        <li>Application and advertising interactions.</li>
+        <li>Diagnostic and performance information.</li>
+        <li>
+            Information necessary to detect and prevent fraud.
+        </li>
+    </ul>
+    <p>
+        This information may be used for advertising delivery,
+        measurement, analytics, security and fraud prevention.
+    </p>
+    <p>
+        Sugar Gems is configured to exclude the Android
+        advertising ID permission from its application manifest.
+        Other identifiers and technical information may still
+        be processed by Google.
     </p>
     <p>
         For more information, please visit:
@@ -100,82 +153,237 @@
         </a>
     </p>
 
-    <h2>4. Advertising Consent</h2>
+    <h2>4. Advertising Consent and Legal Bases</h2>
     <p>
         Sugar Gems uses Google's User Messaging Platform (UMP)
-        to manage advertising consent where applicable.
-        Users can review or change their privacy choices through
-        the advertising privacy option when available.
+        to manage advertising privacy choices where applicable.
     </p>
     <p>
-        Depending on applicable requirements and user choices,
-        advertising may be personalized, non-personalized,
-        limited or unavailable.
+        Users may accept, refuse or manage their advertising
+        consent through the available consent interface.
+    </p>
+    <p>
+        Where required, users can review or change their
+        choices through the advertising privacy option
+        within the game.
+    </p>
+    <p>
+        Refusing advertising consent does not prevent users
+        from accessing the game's core functionality.
+    </p>
+    <p>
+        Depending on applicable requirements and privacy
+        choices, advertisements may be personalized,
+        non-personalized, limited or unavailable.
+    </p>
+    <p>
+        Where the General Data Protection Regulation (GDPR)
+        applies, the relevant legal bases for processing
+        may include:
+    </p>
+    <ul>
+        <li>
+            Consent, where required for advertising or
+            related technologies.
+        </li>
+        <li>
+            Performance of a contract, where processing is
+            necessary to provide requested services.
+        </li>
+        <li>
+            Legitimate interests, where legally permitted
+            and appropriate safeguards are in place,
+            including security and fraud prevention.
+        </li>
+        <li>
+            Compliance with applicable legal obligations.
+        </li>
+    </ul>
+    <p>
+        Users may withdraw their consent at any time
+        where processing is based on consent.
     </p>
 
     <h2>5. Children's Privacy</h2>
     <p>
-        Sugar Gems uses an age selection mechanism to determine
-        appropriate advertising settings.
+        Sugar Gems is designed to provide an age-appropriate
+        experience for users of different ages.
     </p>
     <p>
-        Advertising requests for users classified as children
-        are configured with child-directed treatment and
-        age-appropriate advertising restrictions.
+        The game uses a neutral age selection mechanism
+        to determine appropriate advertising restrictions.
     </p>
     <p>
-        Parents or guardians may contact us with questions
-        concerning their child's privacy.
+        Users classified as children, users who skip age
+        selection and users whose age category is unknown
+        are assigned the game's restricted advertising
+        experience.
+    </p>
+    <p>
+        For these users, Sugar Gems is configured to:
+    </p>
+    <ul>
+        <li>Apply child-directed advertising treatment.</li>
+        <li>Apply under-age-of-consent advertising settings.</li>
+        <li>
+            Restrict advertising content to the
+            General (G) content rating.
+        </li>
+        <li>Request non-personalized advertising.</li>
+        <li>Disable optional rewarded video advertisements.</li>
+        <li>
+            Provide age-appropriate in-game rewards without
+            requiring rewarded advertisements.
+        </li>
+    </ul>
+    <p>
+        The game does not intentionally request children's
+        names, email addresses, phone numbers or precise
+        location information.
+    </p>
+    <p>
+        Third-party advertising services may still process
+        technical information necessary to provide permitted
+        advertising, security and fraud prevention services.
+    </p>
+    <p>
+        Parents and legal guardians may contact Weriva Studio
+        with questions or requests concerning their child's
+        privacy.
     </p>
 
     <h2>6. In-App Purchases</h2>
     <p>
-        A future version of Sugar Gems may offer an optional
-        one-time purchase providing an ad-free experience.
+        The current version of Sugar Gems does not offer
+        in-app purchases.
     </p>
     <p>
-        Purchases are planned to be processed through Google Play.
-        This section will be updated before the purchase
-        functionality becomes available.
+        A future version may introduce an optional one-time
+        purchase providing an ad-free experience.
+    </p>
+    <p>
+        If this feature becomes available, payments are
+        intended to be processed through Google Play's
+        billing system.
+    </p>
+    <p>
+        This Privacy Policy will be updated before purchase
+        functionality is introduced.
     </p>
 
-    <h2>7. Data Retention and Deletion</h2>
+    <h2>7. Data Retention, Security and International Transfers</h2>
     <p>
-        Locally stored game data can be removed by clearing
-        the application's storage or uninstalling the game,
-        subject to device backup and restoration settings.
+        Locally stored game information remains on the
+        user's device until it is removed, replaced or deleted.
+    </p>
+    <p>
+        Users can remove locally stored game information
+        by clearing the application's storage or uninstalling
+        the game, subject to Android backup and restoration
+        settings.
     </p>
     <p>
         Information processed by Google is subject to Google's
         applicable privacy and data retention policies.
     </p>
+    <p>
+        Google Mobile Ads SDK uses encryption in transit
+        to protect information transmitted through its services.
+    </p>
+    <p>
+        Third-party service providers may process information
+        in countries outside the user's country of residence,
+        including outside the European Economic Area.
+    </p>
+    <p>
+        Where applicable, international transfers must be
+        subject to appropriate safeguards under relevant
+        data protection laws.
+    </p>
+    <p>
+        Additional information about Google's data handling,
+        retention and international transfer safeguards
+        is available in Google's Privacy Policy.
+    </p>
+    <p>
+        Information received directly through privacy or
+        support requests is retained only for as long as
+        reasonably necessary to respond to the request
+        and comply with applicable legal obligations.
+    </p>
 
     <h2>8. Privacy Rights</h2>
     <p>
-        Depending on your location and applicable law, you may
-        have rights to access, correct or delete personal data,
-        restrict or object to processing, withdraw consent
-        and lodge a complaint with a data protection authority.
+        Depending on your location and applicable data
+        protection laws, you may have the right to:
+    </p>
+    <ul>
+        <li>Access your personal information.</li>
+        <li>Request correction of inaccurate information.</li>
+        <li>Request deletion of personal information.</li>
+        <li>Restrict certain processing activities.</li>
+        <li>Object to certain processing activities.</li>
+        <li>Request data portability, where applicable.</li>
+        <li>Withdraw consent.</li>
+        <li>
+            Lodge a complaint with a competent data
+            protection authority.
+        </li>
+    </ul>
+    <p>
+        Withdrawing consent does not affect the lawfulness
+        of processing carried out before withdrawal.
     </p>
     <p>
-        You may contact us regarding your privacy rights using
-        the email address below.
+        Users in Poland may contact the Polish Personal
+        Data Protection Office (UODO):
+        <a href="https://uodo.gov.pl/">
+            https://uodo.gov.pl/
+        </a>
+    </p>
+    <p>
+        To exercise your privacy rights, please contact
+        Weriva Studio using the email address provided below.
+    </p>
+    <p>
+        Requests relating to information controlled
+        independently by Google may need to be submitted
+        directly to Google.
     </p>
 
     <h2>9. Changes to This Policy</h2>
     <p>
         This Privacy Policy may be updated to reflect changes
-        to the game, its features, third-party services
+        to Sugar Gems, its features, third-party services
         or applicable legal requirements.
+    </p>
+    <p>
+        The latest version will be available on the official
+        Weriva Studio website.
+    </p>
+    <p>
+        The date displayed at the beginning of this Privacy
+        Policy indicates when it was last updated.
     </p>
 
     <h2>10. Contact</h2>
     <p>
-        For privacy questions or support, please contact:
+        For privacy questions, data protection requests,
+        parental inquiries or general support, please contact:
     </p>
     <p>
+        <strong>Weriva Studio</strong>
+    </p>
+    <p>
+        Email:
         <a href="mailto:werivastudio@gmail.com">
             werivastudio@gmail.com
+        </a>
+    </p>
+    <p>
+        Website:
+        <a href="https://werivastudio.github.io/">
+            https://werivastudio.github.io/
         </a>
     </p>
 
